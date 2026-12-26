@@ -4,5 +4,5 @@ Working on,
 
   &emsp; `night` - my programming language
 
-  &emsp; `kingdoms` - my SDL (soon to be Vulkan) game
+  &emsp; `kingdoms` - my SDL game
   
